@@ -4,7 +4,7 @@ En este proyecto se ponen a prueba conceptos vistos en las clases de Base de Dat
 
 ## Imágenes
 
-
+<img width="1364" height="680" alt="image" src="https://github.com/user-attachments/assets/c8da8277-5a21-43ac-ac42-af1dcce08928" />
 
 ## Pipeline exportado desde compass (5 stages)
 ```
